@@ -75,4 +75,21 @@ footer{margin-left:78px;padding:1rem 1.6rem 1.6rem 0;color:#a9a4ff;font-size:.8r
   .hero,.two,.three{grid-template-columns:1fr}
   .hero img{max-width:320px}
 }
-@media print{.rail,footer{display:none}body{background:#fff}main{margin:0}}
+@media print{.rail,footer{display:none}body{background:#fff}main{margin:0}} 
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("images/starry-night.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+
+.card {
+  background: rgba(7, 20,  fifty, 0.88);
+  backdrop-filter: blur(3px);
+}
+
